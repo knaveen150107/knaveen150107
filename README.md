@@ -1,116 +1,165 @@
 
-<!-- ================= HEADER ================= -->
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:075985,100:0EA5E9&height=220&section=header&text=NAVEEN%20K&fontSize=55&fontColor=ffffff&fontAlignY=35&desc=AI%20%7C%20Machine%20Learning%20%7C%20Software%20Development&descAlignY=57&descSize=17" width="100%"/>
-
 <div align="center">
 
-# Naveen K
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:10151F,50:172536,100:1D4E89&height=190&section=header&text=NAVEEN%20K&fontSize=54&fontColor=F4EBD0&fontAlignY=42&animation=fadeIn"/>
 
-### AI/ML Engineer | Deep Learning Enthusiast | Full Stack Developer
+### `AI / ML ENGINEER IN PROGRESS`
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&duration=3000&pause=1000&color=0EA5E9&center=true&vCenter=true&width=650&lines=Machine+Learning+%26+Deep+Learning;Natural+Language+Processing;Computer+Vision+Developer;Generative+AI+%26+RAG;Building+Intelligent+Applications" />
+**Machine Learning · Deep Learning · Computer Vision · Generative AI**
 
-<br>
+<img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&weight=700&size=17&duration=2800&pause=900&color=55D878&center=true&vCenter=true&width=650&lines=%3E+building+intelligent+systems;%3E+learning+by+shipping+projects;%3E+python+%7C+ml+%7C+deep+learning;%3E+turning+ideas+into+working+software"/>
 
-<img src="https://komarev.com/ghpvc/?username=knaveen150107&label=PROFILE+VIEWS&color=0E75B6&style=flat-square" />
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=knaveen150107&style=flat-square&color=2F9E62&label=PROFILE+VISITORS"/>
 
 </div>
 
 ---
 
-## About Me
+## `> ABOUT`
 
-I'm a third-year B.Tech student specializing in **Artificial Intelligence and Machine Learning**, passionate about building intelligent and scalable software solutions.
+<table>
+<tr>
+<td width="72%">
 
-- Exploring Machine Learning, Deep Learning and NLP.
-- Interested in Computer Vision and Generative AI.
-- Building AI-powered applications using Python and FastAPI.
-- Exploring LLMs, RAG architectures and AI Agents.
-- Developing full-stack applications with React.
+### Naveen K
 
-**Current Focus:** AI Engineering | NLP | Generative AI | Deep Learning
+Third-year B.Tech student specializing in **Artificial Intelligence and Machine Learning**.
 
----
+I enjoy building practical software with Python, exploring machine learning and deep learning, and creating AI-powered applications.
 
-## Technical Skills
+- **Currently exploring:** NLP, Generative AI, RAG and AI Agents
+- **Core interests:** Machine Learning, Deep Learning and Computer Vision
+- **Development:** Python, FastAPI, React and databases
+- **Environment:** Linux · Parrot OS
 
-### Programming Languages
+</td>
+<td width="28%" align="center">
 
-<p align="left">
-<img src="https://skillicons.dev/icons?i=python,java,c,cpp,js,html,css" />
-</p>
+<img src="https://github-readme-stats.vercel.app/api?username=knaveen150107&show_icons=true&hide_title=true&hide_border=true&bg_color=1B202B&title_color=55D878&icon_color=55D878&text_color=E8EAF0" width="100%"/>
 
-### AI / Machine Learning
-
-<p align="left">
-<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv,sklearn" />
-<img src="https://img.shields.io/badge/Generative_AI-412991?style=for-the-badge&logo=openai&logoColor=white"/>
-<img src="https://img.shields.io/badge/NLP-0A66C2?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/RAG-00897B?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/LLMs-7B61FF?style=for-the-badge"/>
-</p>
-
-### Frameworks & Backend
-
-<p align="left">
-<img src="https://skillicons.dev/icons?i=fastapi,django,flask,nodejs,express" />
-</p>
-
-### Frontend Development
-
-<p align="left">
-<img src="https://skillicons.dev/icons?i=react,html,css,tailwind,bootstrap" />
-</p>
-
-### Database & Tools
-
-<p align="left">
-<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,sqlite,git,github,docker,linux,vscode" />
-</p>
+</td>
+</tr>
+</table>
 
 ---
 
-## GitHub Statistics
+## `> SKILL INVENTORY`
+
+**LANGUAGES**
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,java,c,cpp,js&theme=dark"/>
+</p>
+
+**AI / MACHINE LEARNING**
+
+<p>
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,sklearn&theme=dark"/>
+<img src="https://img.shields.io/badge/NLP-55D878?style=flat-square"/>
+<img src="https://img.shields.io/badge/Generative_AI-55D878?style=flat-square&logo=openai&logoColor=10151F"/>
+<img src="https://img.shields.io/badge/RAG-55D878?style=flat-square"/>
+<img src="https://img.shields.io/badge/LLMs-55D878?style=flat-square"/>
+</p>
+
+**WEB & BACKEND**
+
+<p>
+<img src="https://skillicons.dev/icons?i=fastapi,react,nodejs,html,css,tailwind&theme=dark"/>
+</p>
+
+**DATABASES, TOOLS & ENVIRONMENT**
+
+<p>
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,sqlite,git,github,docker,linux,vscode&theme=dark"/>
+</p>
+
+---
+
+## `> PROJECT ARCHIVE`
+
+<table>
+<tr>
+<td width="50%">
+
+### `01` MediAssist AI
+
+AI-assisted medical report explanation using OCR, NLP, retrieval and language models.
+
+**Stack:** Python · EasyOCR · NLP · RAG
+
+</td>
+<td width="50%">
+
+### `02` LifeLink
+
+A blood donation and donor management platform connecting people with blood donation needs.
+
+**Stack:** React · FastAPI · Database
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### `03` SkillSync AI
+
+An AI-based concept for skill matching and personalized recommendations.
+
+**Stack:** Python · RAG · AI Agents
+
+</td>
+<td width="50%">
+
+### `04` Computer Vision Lab
+
+Hands-on experiments in image processing, visual recognition and intelligent detection.
+
+**Stack:** Python · OpenCV · Deep Learning
+
+</td>
+</tr>
+</table>
+
+---
+
+## `> GITHUB TELEMETRY`
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=knaveen150107&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=knaveen150107&show_icons=true&hide_border=true&bg_color=1B202B&title_color=55D878&icon_color=55D878&text_color=E8EAF0&rank_icon=github"/>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=knaveen150107&layout=compact&theme=tokyonight&hide_border=true"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=knaveen150107&layout=compact&hide_border=true&bg_color=1B202B&title_color=55D878&text_color=E8EAF0"/>
 
-<br>
+<br/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=knaveen150107&theme=tokyonight&hide_border=true"/>
+<img width="80%" src="https://streak-stats.demolab.com?user=knaveen150107&hide_border=true&background=1B202B&ring=55D878&fire=55D878&currStreakLabel=55D878&sideLabels=E8EAF0&dates=9AA4B2"/>
+
+<br/>
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=knaveen150107&bg_color=1B202B&color=55D878&line=55D878&point=F4EBD0&area=true&hide_border=true"/>
 
 </div>
 
 ---
 
-## Featured Projects
+## `> CONNECT`
 
-- **MediAssist AI** – AI-powered medical report explanation system.
-- **LifeLink** – Blood donation and donor management platform.
-- **SkillSync AI** – AI-powered skill matching and recommendation system.
-- **Computer Vision Projects** – Image processing and intelligent detection systems.
+<div align="center">
 
----
-
-## Connect With Me
-
-<p align="center">
 <a href="https://github.com/knaveen150107">
-<img src="https://skillicons.dev/icons?i=github" width="45"/>
+<img src="https://img.shields.io/badge/GitHub-10151F?style=for-the-badge&logo=github&logoColor=F4EBD0"/>
 </a>
+
 <a href="https://www.linkedin.com/">
-<img src="https://skillicons.dev/icons?i=linkedin" width="45"/>
+<img src="https://img.shields.io/badge/LinkedIn-10151F?style=for-the-badge&logo=linkedin&logoColor=0A66C2"/>
 </a>
-</p>
 
-<div align="center">
+<br/><br/>
 
-### "Building intelligent solutions, one line of code at a time."
+`> Keep learning. Keep building. Keep shipping.`
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:075985,100:0EA5E9&height=100&section=footer" width="100%"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1D4E89,50:172536,100:10151F&height=100&section=footer"/>
 
 </div>
